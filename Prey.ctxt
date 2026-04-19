@@ -1,0 +1,12 @@
+#BlueJ class context
+comment0.target=Prey
+comment0.text=\r\n\ A\ simple\ model\ of\ a\ prey.\r\n\ \r\n\ Preys\ age,\ move,\ breed,\ type,\ and\ die.\r\n\ @author\ Yingtao\ Zheng(Kevin)\r\n\ @time\ 2025.02.21\r\n\ @version\ 1.0\r\n
+comment1.params=newPreys
+comment1.target=void\ act(java.util.List)
+comment1.text=\r\n\ This\ is\ what\ the\ prey\ does\ most\ of\ the\ time\ -\ it\ runs\ \r\n\ around.\ Sometimes\ it\ will\ breed,\ die\ of\ hunger,\r\n\ or\ die\ of\ old\ age.\r\n\ @param\ newPreys\ A\ list\ to\ return\ newly\ born\ preys.\r\n
+comment2.params=
+comment2.target=void\ metabolism()
+comment2.text=\r\n\ Natural\ metabolism.\ This\ could\ result\ in\ the\ prey's\ death.\r\n
+comment3.params=
+comment3.target=double\ getFoodLevel()
+numComments=4

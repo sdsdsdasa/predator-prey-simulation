@@ -1,0 +1,15 @@
+#BlueJ class context
+comment0.target=Monitor
+comment0.text=\r\n\ Monitor\ mainly\ has\ two\ functions\:\r\n\ 1.\ trackAnimal(Location\ location)\ ->\ select\ one\ animal\ and\ start\ tracking\r\n\ 2.\ getTrackedAnimalInfo()\ ->\ get\ info\ of\ selected\ animal\r\n\ \r\n\ @author\ Kexin\ Wang\r\n\ @time\ 2025.03.03\r\n\ @version\ 2.0\r\n
+comment1.params=field
+comment1.target=Monitor(Field)
+comment2.params=location
+comment2.target=void\ trackAnimal(Location)
+comment2.text=\r\n\ track\ one\ animal\r\n\ @param\ selected\ location\ by\ hand\r\n
+comment3.params=
+comment3.target=java.lang.String\ getTrackedAnimalInfo()
+comment3.text=\r\n\ get\ info\ of\ selected\ animal\r\n\ @return\ info\ of\ selected\ animal\r\n
+comment4.params=
+comment4.target=Animal\ getTrackedAnimal()
+comment4.text=\r\n\ get\ tracked\ animal\r\n\ @return\ the\ tracked\ animal\ object\r\n
+numComments=5

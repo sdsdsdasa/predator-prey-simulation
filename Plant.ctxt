@@ -1,0 +1,15 @@
+#BlueJ class context
+comment0.target=Plant
+comment0.text=\r\n\ Plant.\r\n\ @author\ Kexin\ Wang\r\n\ @time\ 2025.02.21\r\n\ @version\ 1.0\r\n
+comment1.params=field\ location
+comment1.target=Plant(Field,\ Location)
+comment1.text=\r\n\ Create\ a\ new\ plant\ at\ location\ in\ field.\r\n\ @param\ field\ The\ field\ currently\ occupied.\r\n\ @param\ location\ The\ location\ within\ the\ field.\r\n
+comment2.params=
+comment2.target=void\ die()
+comment3.params=
+comment3.target=boolean\ isAlive()
+comment4.params=
+comment4.target=javafx.scene.paint.Color\ getColor()
+comment5.params=
+comment5.target=Location\ getLocation()
+numComments=6

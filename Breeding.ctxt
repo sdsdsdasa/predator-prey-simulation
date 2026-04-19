@@ -1,0 +1,19 @@
+#BlueJ class context
+comment0.target=Breeding
+comment0.text=\r\n\ Breeding\ control\ and\ gene\ mutation.\r\n\ \r\n\ @author\ Kexin\ Wang\r\n\ @time\ 2025.02.21\r\n\ @version\ 1.0\r\n
+comment1.params=
+comment1.target=void\ clearBreedingList()
+comment1.text=\ \r\n\ clear\ breeding\ list\ before\ each\ step\r\n
+comment2.params=animal\ newAnimals
+comment2.target=void\ giveBirth(Animal,\ java.util.List)
+comment2.text=\r\n\ Check\ whether\ or\ not\ this\ predator\ is\ to\ give\ birth\ at\ this\ step.\r\n\ New\ births\ will\ be\ made\ into\ free\ adjacent\ locations.\r\n\ @param\ newPredators\ A\ list\ to\ return\ newly\ born\ predators.\r\n
+comment3.params=animal\ newAnimals
+comment3.target=boolean\ canBreed(Animal,\ java.util.List)
+comment3.text=\r\n\ A\ animal\ can\ breed\ if\ it\ has\ reached\ the\ breeding\ age\ and\ find\ a\ valid\ mate.\r\n\ @return\ true\ if\ the\ animal\ can\ breed,\ false\ otherwise.\r\n
+comment4.params=animal1\ animal2\ newAnimals
+comment4.target=void\ mateWith(Animal,\ Animal,\ java.util.List)
+comment5.params=gene1\ gene2
+comment5.target=java.lang.String\ combineGenes(java.lang.String,\ java.lang.String)
+comment6.params=index\ gene
+comment6.target=boolean\ isValidGene(int,\ java.lang.String)
+numComments=7

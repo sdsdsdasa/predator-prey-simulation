@@ -1,0 +1,15 @@
+#BlueJ class context
+comment0.target=Predator
+comment0.text=\r\n\ A\ simple\ model\ of\ a\ predator.\r\n\ Predators\ age,\ move,\ eat\ preys,\ and\ die.\r\n\ \r\n\ @author\ Yingtao\ Zheng(Kevin)\r\n\ @time\ 2025.02.21\r\n\ @version\ 1.0\r\n
+comment1.params=newPredators
+comment1.target=void\ act(java.util.List)
+comment1.text=\r\n\ This\ is\ what\ the\ predator\ does\ most\ of\ the\ time\:\ it\ hunts\ for\r\n\ preys.\ In\ the\ process,\ it\ might\ breed,\ die\ of\ hunger,\r\n\ or\ die\ of\ old\ age.\r\n\ @param\ newPredators\ A\ list\ to\ return\ newly\ born\ predators.\r\n
+comment2.params=
+comment2.target=void\ metabolism()
+comment2.text=\r\n\ Natural\ metabolism.\ This\ could\ result\ in\ the\ predator's\ death.\r\n
+comment3.params=
+comment3.target=Location\ findFood()
+comment3.text=\r\n\ Look\ for\ preys\ adjacent\ to\ the\ current\ location.\r\n\ Only\ the\ first\ live\ prey\ is\ eaten.\r\n\ @return\ Where\ food\ was\ found,\ or\ null\ if\ it\ wasn't.\r\n
+comment4.params=
+comment4.target=double\ getFoodLevel()
+numComments=5
